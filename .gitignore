@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+data/query_log.sqlite
+data/crawl.log
+.streamlit/secrets.toml

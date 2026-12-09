@@ -1,0 +1,76 @@
+retriever,question,hit,precision,rr,top_url,top_score
+tfidf_baseline,When was ITU established and where is it located?,1,0.4,0.5,https://itu.edu.pk/unesco/,0.3538009524345398
+tfidf_baseline,What is ITU's postal address?,0,0.0,0.0,https://itu.edu.pk/student-services-and-placement-office-sspo/alumni/,0.2981460690498352
+tfidf_baseline,What is the email address of the admission office?,1,0.2,1.0,https://itu.edu.pk/contact/,0.5317181348800659
+tfidf_baseline,Who is the registrar of ITU?,1,0.2,0.5,https://itu.edu.pk/itu-latest-news/undp-itu-punjab-inks-mou-to-attain-sustainable-development-goals-by-establishing-sdg-tech-lab-at-itu/,0.4406977891921997
+tfidf_baseline,Which undergraduate programs does ITU offer?,1,0.8,1.0,https://itu.edu.pk/admissions/faqs/,0.6681719422340393
+tfidf_baseline,Does ITU offer an MS in Data Science?,1,0.4,0.3333333333333333,https://itu.edu.pk/admissions/faqs/,0.4713297486305237
+tfidf_baseline,Can I do a PhD in Computer Science at ITU?,1,0.2,0.2,https://itu.edu.pk/academics-departments/,0.4258175194263458
+tfidf_baseline,What topics are in the PhD admission test?,1,0.2,0.5,https://itu.edu.pk/itu-latest-news/admission-test-announcement/,0.29258865118026733
+tfidf_baseline,What is the fee refund policy if I withdraw in the first 10 days?,1,0.4,1.0,https://itu.edu.pk/admissions/itu-fee-refund-policy/,0.47681567072868347
+tfidf_baseline,Which accreditation bodies recognise ITU programs?,1,0.2,1.0,https://itu.edu.pk/accreditation-bodies/,0.5657663345336914
+tfidf_baseline,Does ITU provide hostel accommodation?,1,0.2,1.0,https://itu.edu.pk/hostel-facility/,0.6456658244132996
+tfidf_baseline,What does the Scientometrics Lab research?,1,0.4,1.0,https://itu.edu.pk/scientometrics-lab/,0.5871197581291199
+tfidf_baseline,What is the Innovations for Poverty Alleviation Lab?,1,0.4,1.0,https://itu.edu.pk/innovations-for-poverty-alleviation-lab/,0.7574307918548584
+tfidf_baseline,What does ORIC do at ITU?,1,0.4,1.0,https://itu.edu.pk/oric/research-commercialization/,0.5508828163146973
+tfidf_baseline,What student societies can I join?,1,0.6,1.0,https://itu.edu.pk/student-societies/,0.5470706224441528
+tfidf_baseline,What is the law that established ITU?,0,0.0,0.0,https://itu.edu.pk/itu-latest-news/sdg-tech-lab-to-develop-scalable-tools-improve-governance-dr-niaz-vc-itu/,0.22125816345214844
+tfidf_baseline,What is the role of the Quality Enhancement Cell?,1,0.2,0.2,https://itu.edu.pk/tors-of-the-quality-enhancement-cell/,0.43210554122924805
+tfidf_baseline,Tell me about the MS Development Studies program,1,0.2,0.5,https://itu.edu.pk/academics-departments/,0.4934830665588379
+tfidf_baseline,What courses were offered under the Kamyab Jawan program?,1,0.2,0.25,https://itu.edu.pk/itu-latest-news/prime-ministers-kamyab-jawan-program/,0.7123433351516724
+tfidf_baseline,Does ITU have a BS in Economics with Data Science?,1,0.6,1.0,https://itu.edu.pk/admissions/bs-economics-with-data-science/,0.777495265007019
+tfidf_baseline,Who is the vice chancellor of ITU?,1,0.2,0.3333333333333333,https://itu.edu.pk/itu-act/,0.694435715675354
+tfidf_baseline,Is ITU home to a UNESCO chair?,1,0.6,1.0,https://itu.edu.pk/unesco/biography/,0.4522787928581238
+tfidf_baseline,What does the placement office do for students?,1,0.8,1.0,https://itu.edu.pk/student-services-and-placement-office-sspo/,0.6195385456085205
+tfidf_baseline,Which accords is ITU's engineering accreditation linked to?,1,0.2,1.0,https://itu.edu.pk/accreditation-bodies/,0.5584141612052917
+tfidf_baseline,Is there a data science lab at ITU?,1,0.2,1.0,https://itu.edu.pk/data-science-lab/,0.5650798082351685
+embeddings_faiss,When was ITU established and where is it located?,1,0.6,1.0,https://itu.edu.pk/about/,0.5816071033477783
+embeddings_faiss,What is ITU's postal address?,1,0.2,1.0,https://itu.edu.pk/contact/,0.4662429988384247
+embeddings_faiss,What is the email address of the admission office?,1,0.2,0.5,https://itu.edu.pk/admission-department/,0.5385408401489258
+embeddings_faiss,Who is the registrar of ITU?,1,0.2,0.3333333333333333,https://itu.edu.pk/registrars-office/,0.6876062750816345
+embeddings_faiss,Which undergraduate programs does ITU offer?,1,0.4,1.0,https://itu.edu.pk/admissions/faqs/,0.6981715559959412
+embeddings_faiss,Does ITU offer an MS in Data Science?,1,0.4,1.0,https://itu.edu.pk/admissions/ms-data-science/,0.6818212866783142
+embeddings_faiss,Can I do a PhD in Computer Science at ITU?,1,0.4,1.0,https://itu.edu.pk/admissions/phd-computer-science/,0.6268089413642883
+embeddings_faiss,What topics are in the PhD admission test?,1,0.4,1.0,https://itu.edu.pk/phd-admission-test-guidelines/,0.5768855214118958
+embeddings_faiss,What is the fee refund policy if I withdraw in the first 10 days?,1,0.4,1.0,https://itu.edu.pk/admissions/itu-fee-refund-policy/,0.5026485323905945
+embeddings_faiss,Which accreditation bodies recognise ITU programs?,0,0.0,0.0,https://itu.edu.pk/admissions/faqs/,0.6277921199798584
+embeddings_faiss,Does ITU provide hostel accommodation?,1,0.2,1.0,https://itu.edu.pk/hostel-facility/,0.6456658244132996
+embeddings_faiss,What does the Scientometrics Lab research?,1,0.4,1.0,https://itu.edu.pk/scientometrics-lab/,0.6770548820495605
+embeddings_faiss,What is the Innovations for Poverty Alleviation Lab?,1,0.4,1.0,https://itu.edu.pk/innovations-for-poverty-alleviation-lab/,0.7574307918548584
+embeddings_faiss,What does ORIC do at ITU?,1,0.4,1.0,https://itu.edu.pk/oric/,0.5754963159561157
+embeddings_faiss,What student societies can I join?,1,0.8,1.0,https://itu.edu.pk/student-societies/,0.5815770030021667
+embeddings_faiss,What is the law that established ITU?,1,0.4,1.0,https://itu.edu.pk/itu-act/,0.6531453728675842
+embeddings_faiss,What is the role of the Quality Enhancement Cell?,1,0.4,1.0,https://itu.edu.pk/vision-mission-statement/,0.5128134489059448
+embeddings_faiss,Tell me about the MS Development Studies program,1,0.4,0.5,https://itu.edu.pk/admissions/ms-management-technology/,0.5879786014556885
+embeddings_faiss,What courses were offered under the Kamyab Jawan program?,1,0.4,0.25,https://itu.edu.pk/itu-latest-news/launching-ceremony-of-prime-ministers-kamyab-jawan-programme/,0.7425059676170349
+embeddings_faiss,Does ITU have a BS in Economics with Data Science?,1,0.4,1.0,https://itu.edu.pk/admissions/bs-economics-with-data-science/,0.777495265007019
+embeddings_faiss,Who is the vice chancellor of ITU?,0,0.0,0.0,https://itu.edu.pk/itu-act/,0.694435715675354
+embeddings_faiss,Is ITU home to a UNESCO chair?,1,0.6,1.0,https://itu.edu.pk/unesco/team/,0.6276600360870361
+embeddings_faiss,What does the placement office do for students?,1,1.0,1.0,https://itu.edu.pk/student-services-and-placement-office-sspo/,0.6195385456085205
+embeddings_faiss,Which accords is ITU's engineering accreditation linked to?,1,0.2,1.0,https://itu.edu.pk/accreditation-bodies/,0.5584141612052917
+embeddings_faiss,Is there a data science lab at ITU?,0,0.0,0.0,https://itu.edu.pk/admissions/ms-data-science/,0.7571783065795898
+hybrid_rrf,When was ITU established and where is it located?,1,0.4,1.0,https://itu.edu.pk/about/,0.5816071033477783
+hybrid_rrf,What is ITU's postal address?,1,0.2,1.0,https://itu.edu.pk/contact/,0.46624302864074707
+hybrid_rrf,What is the email address of the admission office?,1,0.2,1.0,https://itu.edu.pk/contact/,0.5317181348800659
+hybrid_rrf,Who is the registrar of ITU?,1,0.2,0.5,https://itu.edu.pk/registrars-office/,0.6876062750816345
+hybrid_rrf,Which undergraduate programs does ITU offer?,1,0.6,1.0,https://itu.edu.pk/admissions/faqs/,0.6981714963912964
+hybrid_rrf,Does ITU offer an MS in Data Science?,1,0.4,1.0,https://itu.edu.pk/admissions/ms-data-science/,0.6710880994796753
+hybrid_rrf,Can I do a PhD in Computer Science at ITU?,1,0.4,1.0,https://itu.edu.pk/admissions/phd-computer-science/,0.6268089413642883
+hybrid_rrf,What topics are in the PhD admission test?,1,0.4,1.0,https://itu.edu.pk/phd-admission-test-guidelines/,0.5768855214118958
+hybrid_rrf,What is the fee refund policy if I withdraw in the first 10 days?,1,0.4,1.0,https://itu.edu.pk/admissions/itu-fee-refund-policy/,0.5026485323905945
+hybrid_rrf,Which accreditation bodies recognise ITU programs?,1,0.2,0.5,https://itu.edu.pk/itu-latest-news/itus-second-convocation-in-march/,0.6005808711051941
+hybrid_rrf,Does ITU provide hostel accommodation?,1,0.2,1.0,https://itu.edu.pk/hostel-facility/,0.6456658244132996
+hybrid_rrf,What does the Scientometrics Lab research?,1,0.4,1.0,https://itu.edu.pk/scientometrics-lab/,0.6770548820495605
+hybrid_rrf,What is the Innovations for Poverty Alleviation Lab?,1,0.4,1.0,https://itu.edu.pk/innovations-for-poverty-alleviation-lab/,0.7574307918548584
+hybrid_rrf,What does ORIC do at ITU?,1,0.8,1.0,https://itu.edu.pk/oric/,0.5754963159561157
+hybrid_rrf,What student societies can I join?,1,0.8,1.0,https://itu.edu.pk/student-societies/,0.5470706224441528
+hybrid_rrf,What is the law that established ITU?,1,0.4,1.0,https://itu.edu.pk/itu-act/,0.4990462362766266
+hybrid_rrf,What is the role of the Quality Enhancement Cell?,1,0.6,1.0,https://itu.edu.pk/vision-mission-statement/,0.5128134489059448
+hybrid_rrf,Tell me about the MS Development Studies program,1,0.4,1.0,https://itu.edu.pk/ms-development-studies-development-technology-and-policy/,0.5501638054847717
+hybrid_rrf,What courses were offered under the Kamyab Jawan program?,1,0.4,0.25,https://itu.edu.pk/itu-latest-news/launching-ceremony-of-prime-ministers-kamyab-jawan-programme/,0.7425059676170349
+hybrid_rrf,Does ITU have a BS in Economics with Data Science?,1,0.4,1.0,https://itu.edu.pk/admissions/bs-economics-with-data-science/,0.777495265007019
+hybrid_rrf,Who is the vice chancellor of ITU?,1,0.2,0.3333333333333333,https://itu.edu.pk/itu-act/,0.694435715675354
+hybrid_rrf,Is ITU home to a UNESCO chair?,1,0.6,1.0,https://itu.edu.pk/unesco/team/,0.6276600360870361
+hybrid_rrf,What does the placement office do for students?,1,0.8,1.0,https://itu.edu.pk/student-services-and-placement-office-sspo/,0.6195385456085205
+hybrid_rrf,Which accords is ITU's engineering accreditation linked to?,1,0.2,1.0,https://itu.edu.pk/accreditation-bodies/,0.5584141612052917
+hybrid_rrf,Is there a data science lab at ITU?,1,0.2,0.3333333333333333,https://itu.edu.pk/admissions/ms-data-science/,0.7571783065795898

@@ -1,0 +1,22 @@
+{
+  "k": 5,
+  "n_questions": 29,
+  "n_in_scope": 25,
+  "retrieval": {
+    "embeddings_faiss": {
+      "hit_at_k": 0.88,
+      "precision_at_k": 0.368,
+      "mrr": 0.783
+    },
+    "hybrid_rrf": {
+      "hit_at_k": 1.0,
+      "precision_at_k": 0.408,
+      "mrr": 0.877
+    },
+    "tfidf_baseline": {
+      "hit_at_k": 0.92,
+      "precision_at_k": 0.328,
+      "mrr": 0.693
+    }
+  }
+}
