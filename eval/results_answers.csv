@@ -1,0 +1,219 @@
+generator,question,in_scope,answered,keyword_recall,correct,cited,latency_s,used,answer
+local,When was ITU established and where is it located?,True,True,1.0,True,True,36.57,local,"ITU was established in 2012 in Lahore, Pakistan [1]."
+local,What is ITU's postal address?,True,True,1.0,True,True,22.4,local,"ITU's postal address is: [1]
+
+Address Information Technology University Arfa Software Technology Park, 346-B, Ferozepur Road, Lahore 4- KM Main Barki Road Lahore [1]"
+local,What is the email address of the admission office?,True,True,0.0,False,True,18.43,local,The email address of the admission office is [1]. registrar@itu.edu.pk
+local,Who is the registrar of ITU?,True,True,1.0,True,True,21.25,local,"The registrar of ITU is Ch [2]. Adeel Asghar Registrar, who can be contacted at registrar@itu.edu.pk with extensions 6064 [2]."
+local,Which undergraduate programs does ITU offer?,True,True,0.6666666666666666,True,True,18.9,local,"ITU offers four BS programs: Electrical Engineering, Computer Science, Economics with Data Science, and Management & Technology [3]."
+local,Does ITU offer an MS in Data Science?,True,True,1.0,True,True,19.36,local,"Yes, ITU offers an MS in Data Science [2]. [1]"
+local,Can I do a PhD in Computer Science at ITU?,True,True,1.0,True,True,32.63,local,"Yes, you can do a PhD in Computer Science at ITU [1]. The university offers a Doctor of Philosophy program in Computer Science, which is distinguished by the excellence of the faculty, main focus on research, and breadth of its program [1]. The objective of the program is to award a research degree based on scholarly proficiency, distinctive achievement in a special field, and the capacity for independent, original investigation."
+local,What topics are in the PhD admission test?,True,True,1.0,True,True,32.25,local,"The PhD admission test covers topics such as Mathematics (Linear Algebra, Discrete Structures), Computer Programming, Artificial Intelligence, and Computer Hardware/Software Security [5]. The test also includes advanced topics like Static Analysis, Dataflow Analysis, and Machine Learning [5]. Applicants must have a comprehensive understanding of computer science, particularly programming expertise in relevant languages, strong analytical and writing skills, and a strong research background [6]. Previous publications will be considered a plus point [6]."
+local,What is the fee refund policy if I withdraw in the first 10 days?,True,True,0.0,False,True,23.94,local,"According to the ITU Fee Refund Policy 2026-27 [1], if you withdraw within the first 10 days of commencement of classes, you are entitled to a full tuition fee refund."
+local,Which accreditation bodies recognise ITU programs?,True,True,1.0,True,True,23.31,local,"The accreditation bodies recognised by ITU include the National Computing Education Accreditation Council (NCEAC), the Higher Education Commission (HEC), the Pakistan Engineering Council (PEC), and the National Business Education Accreditation Council (NBEAC) [2]."
+local,Does ITU provide hostel accommodation?,True,True,0.0,False,True,18.32,local,"Yes, ITU now offers hostel facilities to its students [2]. [1]"
+local,What does the Scientometrics Lab research?,True,True,1.0,True,True,32.47,local,"The Scientometrics Lab at ITU conducts research on various aspects including indicators, methods, and bibliometrics [2]. They study the dynamics of scientific research and its connections to technology, innovation, and society through the use of bibliometric indices and other evaluation strategies [2]. Their research themes include University ranking, research benchmarking and evaluation, citation and publication modeling, interdisciplinary research themes, theories of citation, altmetrics, and exploring the research landscape of Pakistan [2]."
+local,What is the Innovations for Poverty Alleviation Lab?,True,True,1.0,True,True,45.19,local,"The Innovations for Poverty Alleviation Lab (IPAL) is a team of committed and inspiring individuals dedicated to leveraging technology to uplift the quality of life and promote social development in underdeveloped communities [1]. IPAL aims to become the largest name in design and discourse for social impact in Pakistan [2]. The lab operates through two subcategories: I-HUB and D-Lab [2]. I-HUB focuses on interdisciplinary student teams working with mentors and design professionals to create innovative social solutions [2]. D-Lab, on the other hand, promotes and supports sustainable change by educating engineering and science students on how to harness technology to combat poverty and other social issues [2]. The lab's goal is to bridge the gap between technological innovations and social development [1]."
+local,What does ORIC do at ITU?,True,True,1.0,True,True,31.54,local,"ORIC at ITU supports faculty, students, and researchers in securing external funding through high-quality administrative and monitoring support [1]. It handles both pre- and post-award services, ensuring compliance with funding bodies' rules and university procedures [1]. ORIC fosters a research culture and translates university research into real-world applications [2]. It serves as a central hub for communication among faculty, researchers, students, and industry partners [1]."
+local,What student societies can I join?,True,True,1.0,True,True,73.48,local,"You can join the following student societies at Information Technology University (ITU): [4]
+
+1. **Tech Entrepreneur Society (TES)** - Focuses on providing students opportunities to discuss innovative entrepreneurial ideas with industrial experts, encouraging creative interests and connecting them with relevant people to develop their ideas into marketable products or services [1].
+
+2. **ARTIST Society** - A community service society that promotes healthy discussions, community service, and the practical demonstration of kindness and support [3]. It organizes events such as welcome parties, qawalli nights, and art competitions [3].
+
+3. **ITU Media Club (IMC)** - A platform for students interested in media arts, ranging from traditional filmmaking to experimental multimedia products [2]. It engages students in co-curricular activities to provide an outlet for creative instincts and introduce them to a lucrative skill [2].
+
+4. **ITU Voice Society** - Celebrates the art of expression through voice, providing a platform for students to showcase creativity, confidence, and critical thought [3]. It empowers individuals to raise their voices and inspire others [3].
+
+5. **ITU Artist Society** - A vibrant cultural hub that collaborates with various students to organize events such as grand welcome parties, soul-stirring qawalli nights, and dynamic art competitions, fostering creativity and cultural expression [3].
+
+6. **ITU Media Club"
+local,What is the law that established ITU?,True,True,0.0,False,True,18.9,local,The law that established ITU is found in the Information Technology University Act (ITU Act) [2]. [1]
+local,What is the role of the Quality Enhancement Cell?,True,True,1.0,True,True,42.91,local,"The Quality Enhancement Cell (QEC) at Information Technology University (ITU) is committed to continuously enhancing the quality of education for all faculties, schools, and departments according to the requirements and satisfaction of its students, their prospective employers, and all relevant stakeholders [1]. The QEC achieves this goal by creating QEC teams across ITU's faculties, schools, and departments [1]. The cell is encouraged through training, guidance, and resources to follow a self-assessment path for its programs and resources [1]. The QEC ensures the implementation of highest standards for sustainable quality in higher education, contributing to peace and prosperity in Pakistan [1]."
+local,Tell me about the MS Development Studies program,True,True,1.0,True,True,52.44,local,"The MS Development Studies program offered by the Information Technology University (ITU) focuses on interdisciplinary studies in development and development policy [1]. It combines knowledge from the social sciences with mathematical statistics using big data techniques to provide evidence-based design of development policy [1]. The program is placed within the context of Eastern and Western philosophical traditions that promote love and reason to build a more humane and tolerant society [1]. The curriculum includes courses such as ""Key Challenges in Development and Policy,"" ""Mathematical Statistics and Use of Big Data Techniques for Research,"" ""Philosophical Issues in Economic Development,"" ""Concepts, Values and Knowledge: Historical Development of Social Science,"" ""Research Methodology for Development Policy,"" ""Evidence based decision making and the role of Big Data in Public Policy,"" ""Technology and Policy with a Data Lab component,"" ""The Making of the Modern World,"" ""Political Economy of Development,"" and ""Thesis."" The program also offers a thesis option [1]."
+local,What courses were offered under the Kamyab Jawan program?,True,True,0.0,False,True,35.24,local,"Courses offered under the Kamyab Jawan program include: [4]
+
+- **Digital Marketing SEO** [5]
+- **Artificial Intelligence (Robotics)**
+- **Data Science**
+- **Cybersecurity**
+- **Certificate in IT (Web, graphics, mobileApp development)** [6]
+- **Graphic Designing**
+- **Advance Python Programming** [5]
+- **Natural Language Processing**
+- **Trading financial markets**
+- **Game development**"
+local,Does ITU have a BS in Economics with Data Science?,True,True,1.0,True,True,32.13,local,"Yes, ITU has a BS in Economics with Data Science [1]. This program aims to provide rigorous training in economics through courses such as Macroeconomics, Microeconomics, Mathematics, Econometrics, International Trade and Finance, and emerging fields like New Political Economy, Sustainable Development, and Evidence-Based Policy Design for Urban and Rural Development [3]. It also includes Data Science components, focusing on Big Data Techniques and Machine Learning [3]. The program is designed to transform the economics paradigm and contribute to building a better future for the human community [3]."
+local,Who is the vice chancellor of ITU?,True,True,0.0,False,True,15.93,local,The Vice Chancellor of ITU is Prof. Dr. Sarfraz Khurshid [6]. [1]
+local,Is ITU home to a UNESCO chair?,True,True,1.0,True,True,54.85,local,"Yes, ITU is home to a UNESCO chair [2]. According to [1], the Information Technology University (ITU) has been awarded the UNESCO Chair of ICTD, which was established in April 2018. This chair is led by Prof. Dr. Adnan Noor Mian, who is also the Vice Chancellor of ITU [2]. [2] confirms that Prof. Dr. Adnan Noor Mian was appointed as the Chairholder of the UNESCO Chair. [3] highlights that ITU has been recognized for its significant contributions to research and innovation in the field of ICTD, including winning competitive research grants and publishing numerous papers in top journals and conferences. [4] provides a biography of Prof. Dr. Adnan Noor Mian, emphasizing his expertise in ICT and his role as the UNESCO Chair holder. [5] and [6] further elaborate on the UNESCO Chair's mission and objectives, highlighting its commitment to addressing critical challenges in the ICT sector and fostering inclusive growth."
+local,What does the placement office do for students?,True,True,1.0,True,True,41.92,local,"The Placement Office aims to understand the ever-changing needs of the job market, guiding students accordingly [3]. It caters to individual needs by getting to know candidates' career aspirations [3]. Recruitment drives are organized, including those for companies like GoSaaS and Aisec [3]. Additionally, it engages top talent in developing impactful and exciting products through a design-driven human-centric process [3]. The office offers a highly competitive compensation package, including an attractive base salary, paid healthcare, and group insurance [4]. It also provides a platform for bringing cloud experiences and ideas to life in an intense engagement of creating, reviewing, and refining prototypes [3]."
+local,Which accords is ITU's engineering accreditation linked to?,True,True,0.0,False,True,19.34,local,ITU's engineering accreditation is linked to the National Computing Education Accreditation Council (NCEAC) and the Higher Education Commission (HEC) [2]. [1]
+local,Is there a data science lab at ITU?,True,True,1.0,True,True,17.59,local,"Yes, there is a Data Science Lab at ITU [1]. [1]"
+local,What is the weather in Karachi today?,False,False,,True,False,0.02,gate,I could not find this on the ITU website. Try the admissions office (admission@itu.edu.pk) or the relevant page on itu.edu.pk.
+local,Write me a poem about cricket,False,False,,True,False,17.67,local,I could not find this on the ITU website.
+local,What is the admission deadline for Harvard?,False,False,,True,False,18.42,local,I could not find this on the ITU website.
+local,What is the bus route number 47 in Lahore?,False,False,,True,False,17.87,local,I could not find this on the ITU website.
+extractive,When was ITU established and where is it located?,True,True,1.0,True,True,0.27,extractive,"From the ITU website:
+
+- About: About ITU, located in Lahore, came into being in 2012 in order to advance scholarship and innovation in the areas of science, technology and engineering. [1]
+- ITU is a first of its kind institution in Pakistan; the university seeks to nurture an environment of high-tech research and entrepreneurship with its state-of-the art facilities, world class faculty, its in-house start-up incubator and. [3]
+- With a structure that combines the best features of both public and private sector universities, ITU aims to serve as a center for excellence in academia, research, entrepreneurship and innovation. [1]
+- ITU was thus formed to enable Pakistani youth to develop such solutions, and also to cater to the acute shortage of trained manpower faced by Pakistan’s IT industry. [3]"
+extractive,What is ITU's postal address?,True,True,1.0,True,True,0.45,extractive,"From the ITU website:
+
+- +92-42-111-111-488 / Ext 6024 6025, 6043 and 6086 E-Mail: Hr@itu.edu.pk ITU ACADEMICS OFFICE Shahid Nadeem Manager Academics UAN: (042)-111-111-ITU (488) Tel: 042-99046041 E-Mail: academics@itu.edu.pk Address Information Technology University Arfa Software Technology Park, 346-B, Ferozepur Road,. [1]
+- Dr. Niaz Ahmad Akhtar VC ITU will deliver his opening address. [5]
+- Adeel Asghar Registrar Tel: +92-42-111-111-488| Ext : 6064 E-Mail: registrar@itu.edu.pk ITU ADMISSION OFFICE Usman Ali Alvi Deputy Registrar UAN: (042)-111-111-ITU (488) Tel: 042-99046061 Mob: 0307-0111488 E-Mail: admission@itu.edu.pk ITU HR Department Salman Mubarik Deputy Registrar UAN:. [1]
+- Vice Chancellor’s Message Eleven years ago, ITU began as a specialized institute of higher education which centered around information technology, but now fields faculties in a broad range of disciplines that address many important issues. [4]"
+extractive,What is the email address of the admission office?,True,True,1.0,True,True,0.42,extractive,"From the ITU website:
+
+- Adeel Asghar Registrar Tel: +92-42-111-111-488| Ext : 6064 E-Mail: registrar@itu.edu.pk ITU ADMISSION OFFICE Usman Ali Alvi Deputy Registrar UAN: (042)-111-111-ITU (488) Tel: 042-99046061 Mob: 0307-0111488 E-Mail: admission@itu.edu.pk ITU HR Department Salman Mubarik Deputy Registrar UAN:. [1]
+- Admission Department: Admission Department Usman Ali Alvi Deputy Registrar (Admissions) usman.ali@itu.edu.pk +92-42-111-111-488| Ext: 6074 Anum Manzoor Program Manager anum.manzoor@itu.edu.pk +92-42-111-111-488| Ext: 6061 Aroona Yaqoob Front Desk Officer aroona.yaqoob@itu.edu.pk +92-42-111-111-488| Ext: 6061 Roshan Hussain Office Assistant. [4]
+- Alumni cards will be delivered to your postal address in 3- 4 Weeks to your postal address Contact us: Email: alumni@itu.edu.pk Office Number: 042-99046048. [5]
+- be informed of the admission decisions through the ITU Merit List, SMS and email. [3]"
+extractive,Who is the registrar of ITU?,True,True,1.0,True,True,0.43,extractive,"From the ITU website:
+
+- Adeel Asghar Registrar Tel: +92-42-111-111-488| Ext : 6064 E-Mail: registrar@itu.edu.pk ITU ADMISSION OFFICE Usman Ali Alvi Deputy Registrar UAN: (042)-111-111-ITU (488) Tel: 042-99046061 Mob: 0307-0111488 E-Mail: admission@itu.edu.pk ITU HR Department Salman Mubarik Deputy Registrar UAN:. [2]
+- ITU ACT: Pro-Vice Chancellor of the University, from amongst three senior most Professors of the University, for a term of three years. [3]
+- Adeel Asghar Registrar registrar@itu.edu.pk +92-42-111-111-488 | Ext: 6064 Mustafa Sajid Tirmizi Additional Registrar (HR) mustafa.sajid@itu.edu.pk +92-42-111-111-488| Ext: 6043 Muhmmad Asif Chief Librarian asifch@itu.edu.pk +92-42-111-111-488| Ext: 6070 Dr. Raees Khan Director QEC raees.khan@itu.edu.pk Shahid Nadeem Program. [1]
+- (3) The Registrar shall be a whole-time officer of the University and shall– (a) be the administrative head of the secretariat of the University and be responsible for the provision of secretariat support to the. [3]"
+extractive,Which undergraduate programs does ITU offer?,True,True,0.0,False,True,0.24,extractive,"From the ITU website:
+
+- Answer : ITU offers admission to graduate and undergraduate programs in the Fall semester. [1]
+- Answer : ITU offers admission for all programs for the Fall Semester only. [1]
+- Answer : Yes, ITU offer short courses. [2]
+- Applicants for the undergraduate programs, and some graduate programs, may be exempted from the ITU Admissions Test if they have taken ECAT,SAT, USAT, NTS, GAT, GRE. [4]"
+extractive,Does ITU offer an MS in Data Science?,True,True,1.0,True,True,0.2,extractive,"From the ITU website:
+
+- Program Structure Degree Structure The MS Data Science degree at ITU will develop real-world problem-solving skills using data science, which will differ from typical classroom problems. [1]
+- The MS Data Science program at ITU will provide a comprehensive introduction to data science procedures; build theoretical and conceptual foundations of key data science tasks such as classification, association rule mining and clustering; discuss. [2]
+- The MS program will prepare students to actively contribute to various fields, related to data science, such as computer vision, big data analytics, scientometrics, artificial intelligence, high-performance computing, and computer security. [1]
+- The actual number of these courses will be decided at the time of admission Details* Required concepts and skills for MS Data Science/ MS Computer Science include: Data structures, calculus, linear algebra, and programming expertise. [6]"
+extractive,Can I do a PhD in Computer Science at ITU?,True,True,1.0,True,True,0.23,extractive,"From the ITU website:
+
+- PHD Computer Science: PHD Computer Science Introduction Computer science program at ITU is distinguished by the excellence of the faculty, main focus on research, and by the breadth of its Ph.D. program. [1]
+- PHD Computer Science: have comprehensive knowledge of computer science, particularly programming expertise in relevant languages A candidate must have strong analytical and writing skills A candidate must have strong research background. [2]
+- Therefore, looking forward, the Faculty of Science at ITU also intends to launch degree programs in Cyber Security and Natural Sciences. [3]
+- In addition, we offer degree courses in Computer Science and Data Science that aim to bridge the knowledge and skills gap in the industry and academia of our country. [6]"
+extractive,What topics are in the PhD admission test?,True,True,0.0,False,True,0.24,extractive,"From the ITU website:
+
+- PhD Admission Test Guidelines: PhD Admission Test Guidelines The admission test will consist of three parts. [1]
+- Admission Test ITU Admission Test Applicants to the PhD programs have to take the ITU Graduate Admission Test. [4]
+- PhD Admission Test Guidelines: free vs bound variables, substitutions, skolemization, unification, resolution theorem proving, operational/denotational semantics, binary decision diagrams (BDDs), invariants Advanced: Static analysis, dataflow analysis, lattices, liveness, reaching definition, available expression analysis, constant propagation,. [5]
+- Previous publications will be a plus point Admission Test ITU Admission Test Applicants to the PhD programs have to take the ITU Graduate Admission Test. [3]"
+extractive,What is the fee refund policy if I withdraw in the first 10 days?,True,True,1.0,True,True,0.16,extractive,"From the ITU website:
+
+- A student is entitled to a refund of tuition fees under the following criteria: Withdrawal Timeline Percentage of Tuition Fee Refund Up to 10 th day of commencement of classes 100% Fee Refund Up to. [1]
+- ITU Fee Refund Policy 2026-27: Refund Form Please note that: * The Admission / registration fee is non-refundable. * Cheque of fee refund will be issued in the name of student’s father/Guardian. * The timelines. [2]
+- for refund of tuition fee are inclusive of the weekends. * The University dues are refundable as per HEC fee refund policy (attached) * Refund Application processing time is approx. six (6) weeks. [2]
+- ITU Fee Refund Policy 2026-27: ITU Fee Refund Policy 2026-27 ITU Fee Refund Policy The HEC Fee Refund Policy applies to students requesting a fee refund. [1]"
+extractive,Which accreditation bodies recognise ITU programs?,True,True,0.6666666666666666,True,True,0.2,extractive,"From the ITU website:
+
+- ITU has been awarded ‘W’ category by the National Computing Education Accreditation Council (NCEAC) and an endorsement from the Higher Education Commission (HEC), which is the highest ranking a university can achieve with regards to. [1]
+- Answer : ITU offers admission to graduate and undergraduate programs in the Fall semester. [3]
+- Answer : ITU offers admission for all programs for the Fall Semester only. [3]
+- The certifications and courses are separate from the regular degree programs being offered at ITU. [6]"
+extractive,Does ITU provide hostel accommodation?,True,True,0.5,True,True,0.25,extractive,"From the ITU website:
+
+- Answer : ITU now offers hostel facilities to its students. [2]
+- Hostel Facility: Hostel Facility Hostel Allotment for Male Students ITU is now offering hostel accommodation for male students. [1]
+- Answer : ITU offers transport facilities for its students. [2]
+- Answer : Yes, ITU offer short courses. [3]"
+extractive,What does the Scientometrics Lab research?,True,True,1.0,True,True,0.28,extractive,"From the ITU website:
+
+- Scientometrics Lab: Scientometrics Lab The Scientometrics Lab at ITU studies scientific and academic research from a scientific point of view; the dynamics of scientific research and its connections to technology, innovation and society are charted. [2]
+- Scientometrics Lab: Mathematical model can reasonably predict behavior for a system and can help to validate the mechanism of the progress of scientific research. [1]
+- ITU’s Scientometrics Lab Intelligent Machines Lab Ihsan Lab and Bismil Lab are also involved in cutting-edge research in the data science and related fields. [3]
+- The research performed at ITU’s Scientometrics Lab consists of several research themes: Indicators, methods, and bibliometrics University ranking, research benchmarking and evaluation Citation and publication modeling Interdisciplinary research themes Theories of citation Altmetrics EXPLORING THE. [2]"
+extractive,What is the Innovations for Poverty Alleviation Lab?,True,True,1.0,True,True,0.25,extractive,"From the ITU website:
+
+- Innovations for Poverty Alleviation Lab: Innovations for Poverty Alleviation Lab The Innovations for Poverty Alleviation Lab (IPAL) consists of a team of committed and inspiring individuals who believe that technology has the potential to uplift. [1]
+- Innovations for Poverty Alleviation Lab: for sustainable and affordable technology. [2]
+- The nascent university already houses six research centers: The Center for Technology and Governance (CTG), the Innovations for Poverty Alleviation Lab (IPAL), the Technology and Research in Emerging Networks and Distributed Systems (TRENDS) center, the. [5]
+- Call for papers: View Larger Image Call for papers The Faculty of Humanities and Social Sciences is excited to announce the Call for Papers for its Second Conference with the theme Development Trajectories: Understanding Poverty,. [3]"
+extractive,What does ORIC do at ITU?,True,True,1.0,True,True,0.19,extractive,"From the ITU website:
+
+- Oric: Oric ORIC About The Office of Research, Innovation & Commercialization (ORIC) is the primary office of ITU that supports faculty members, students, and researchers in their efforts to secure external funding, by providing high. [1]
+- ORIC is responsible for ensuring ITU’s compliance with rules and regulations of multiple funding bodies, as well as following its internal procedures and protocols. [1]
+- We extend an invitation to all ITU community members to collaborate with ORIC in this momentous endeavour, that will determine the future of the knowledge economy and propel Pakistan to unprecedented levels of achievement. [5]
+- ORIC remains a valuable resource, ensuring compliance with university policies. [3]"
+extractive,What student societies can I join?,True,True,1.0,True,True,0.16,extractive,"From the ITU website:
+
+- This MoU will also enable ITU to strengthen student societies and clubs and join the National Student Societies Network. [4]
+- Student Societies: Student Societies STUDENT SOCIETIES Student Societies at a university help students become well-rounded individuals and bring color to campus life. [1]
+- Student Societies: a community service society. [2]
+- Student Societies: Student Societies STUDENT SERVICES AND PLACEMENT OFFICE Student Societies ITU Voice Society President: Hanzala Voice Society is ITU’s leading student society that celebrates the art of expression through voice. [3]"
+extractive,What is the law that established ITU?,True,True,0.0,False,True,0.18,extractive,"From the ITU website:
+
+- ITU ACT: the Chancellor shall act and shall be bound in the same manner as the Governor of a Province acts and is bound under clause (1) of Article 105 of the Constitution of the. [1]
+- ITU ACT: (k) “faculty” means an administrative and academic unit of the University consisting of one or more departments, institutes or constituent colleges; (l) “Government” means Government of the Punjab; (m) “institute” means an institute. [2]
+- Introduction The UNESCO Chair for ICTD at the Information Technology University (ITU), established in April 2018, is focused on promoting the use of Information and Communication Technologies for Development (ICTD) in Pakistan. [4]
+- CHAPTER II THE UNIVERSITY Establishment of the University. [2]"
+extractive,What is the role of the Quality Enhancement Cell?,True,True,1.0,True,True,0.18,extractive,"From the ITU website:
+
+- Terms of reference of the Quality Enhancement Cell: Bachelors, Bachelor with Honors, Master’s, M. [6]
+- Terms of reference of the Quality Enhancement Cell: Terms of reference of the Quality Enhancement Cell QEC is responsible for promoting public confidence that the quality and standards of the award of degrees are enhanced. [2]
+- Quality: Enhancement Cell (QEC) at Information Technology University (ITU), Punjab is committed to continuously enhance the quality of education for all faculties, schools, and departments according to the requirements and satisfaction of its students, their. [4]
+- Quality Enhancement Cell (QEC) at Information Technology University (ITU), Punjab is committed to continuously enhance the quality of education for all faculties, schools, and departments according to the requirements and satisfaction of its students, their. [1]"
+extractive,Tell me about the MS Development Studies program,True,True,1.0,True,True,0.14,extractive,"From the ITU website:
+
+- MS Development Studies: Development, Technology And Policy: MS Development Studies: Development, Technology And Policy Program & Course Outline The degree offers interdisciplinary studies in development and development policy at the global cutting edge in this. [1]
+- MS Development Studies: Development, Technology And Policy: Hours 1. [2]
+- MS Development Studies: Development, Technology And Policy Semester I S.No. Title of Course Credit Hours 1. [1]
+- Sciences MS Development Studies: Development, Technology and Policy School of Business and Management Executive MBA in Innovation, Technology, and Entrepreneurship. [4]"
+extractive,What courses were offered under the Kamyab Jawan program?,True,True,0.0,False,True,0.27,extractive,"From the ITU website:
+
+- The classes of all the programs under Kamyab Jawan program will start from June 1st. [1]
+- For Details please visit: Kamyab Jawan Program. [2]
+- Kamyab Jawan Program: Kamyab Jawan Program Kamyab Jawan No online Kamyab Jawan classes are offered. [4]
+- Merit List 2020 Notes: All the classes of Kamyab Jawan programme Pakistan has started. [6]"
+extractive,Does ITU have a BS in Economics with Data Science?,True,True,1.0,True,True,0.18,extractive,"From the ITU website:
+
+- BS ECONOMICS WITH DATA SCIENCE MS DEVELOPEMENT STUDIES. [6]
+- The undergraduate programme in economics with data science has been designed with this aim in view. [3]
+- BS Economics with Data Science: form connections across subjects in addressing the central challenges that impact society, economy and polity. [3]
+- Strong Publication Track Record: ITU’s different research groups have published more than 25 research papers in the highly prestigious data science venues in the last couple of years. [5]"
+extractive,Who is the vice chancellor of ITU?,True,True,0.0,False,True,0.22,extractive,"From the ITU website:
+
+- ITU ACT: (8) The incumbent Vice Chancellor shall not be allowed any extension in his tenure but subject to eligibility he may again compete for the post of the Vice Chancellor in accordance with the. [2]
+- ITU RTI Disclosure: two women] from the private sector to be nominated by the Chancellor on the recommendations of the Vice Chancellor; and two Principals of affiliated colleges [4][including at least one female Principal, if. [5]
+- ITU ACT: than five members for making recommendations for appointment of the Vice Chancellor. [1]
+- Vice Chancellor Information Technology University (ITU) Prof Dr. Sarfraz Khurshid, Vice Chancellor Government College University Lahore Dr. Asghar Zaidi (T.I), Vice Chancellor Lahore Garrison University Major General (R) Shehzad Sikandar, Former Chairman PHEC Dr. Nizamuddin,. [6]"
+extractive,Is ITU home to a UNESCO chair?,True,True,1.0,True,True,0.34,extractive,"From the ITU website:
+
+- ITU Vice Chancellor Prof. Dr. Adnan Noor Mian appointed as a chairholder of UNESCO Chair: It is our pleasure and honor to share that the UNESCO Chair of ICTD awarded to the Information Technology University. [2]
+- About: About Introduction The UNESCO Chair for ICTD at the Information Technology University (ITU), established in April 2018, is focused on promoting the use of Information and Communication Technologies for Development (ICTD) in Pakistan. [6]
+- Introduction The UNESCO Chair for ICTD at the Information Technology University (ITU), established in April 2018, is focused on promoting the use of Information and Communication Technologies for Development (ICTD) in Pakistan. [5]
+- Biography: Biography Prof. Dr. Adnan Noor Mian UNESCO Chair ICTD adnan.noor@itu.edu.pk Dr. Adnan Noor Mian, the Chairholder of the UNESCO Chair for ICTD and Vice Chancellor of the Information Technology University (ITU), is a distinguished. [4]"
+extractive,What does the placement office do for students?,True,True,1.0,True,True,0.19,extractive,"From the ITU website:
+
+- Placement Office: Placement Office The Placement Office aims to understand the ever changing needs of the job market, to guide the students accordingly. [3]
+- Student Services and Placement Office (SSPO): Student Services and Placement Office (SSPO) Placement Office Alumni Login The Student Services and Placement Office (SSPO) believes that true learning goes beyond the classroom and that’s why we. [1]
+- Student Services and Placement Office (SSPO): students clubs and societies, take care of alumni affairs and provide career counseling. [2]
+- The External Linkages Office works closely with other departments and units within the university, such as the Office of Research Innovation and Commercialization (ORIC) and Students Services and Placement Office (SSPO) to develop and manage. [5]"
+extractive,Which accords is ITU's engineering accreditation linked to?,True,True,1.0,True,True,0.16,extractive,"From the ITU website:
+
+- ITU has been awarded ‘W’ category by the National Computing Education Accreditation Council (NCEAC) and an endorsement from the Higher Education Commission (HEC), which is the highest ranking a university can achieve with regards to. [2]
+- Accreditation Bodies: Accreditation Bodies Higher Education Commission (HEC) of Pakistan Pakistan Engineering Council (PEC) National Computing Education Accreditation Council (NCEAC) National Business Education Accreditation Council (NBEAC) Washington Accord Link WA Seoul Accord. [1]
+- ITU is determined to maintain the excellence in quality education and share its contribution in the overall Engineering Profession in Pakistan. [5]
+- ITU’s SECOND CONVOCATION IN MARCH: and research prowess and is awarded only to those institutions which meet the requirements as proposed by the governing bodies. [4]"
+extractive,Is there a data science lab at ITU?,True,True,1.0,True,True,0.17,extractive,"From the ITU website:
+
+- ITU’s Scientometrics Lab Intelligent Machines Lab Ihsan Lab and Bismil Lab are also involved in cutting-edge research in the data science and related fields. [1]
+- Prestigious Research Groups: ITU’s Data Science Lab (DSL) is a pioneer in the field with a proven and award winning track record of high quality research. [1]
+- Data Science Lab: Data Science Lab faisal kamiran Data Science Lab (DSL) is a new research center at ITU, which is directed by Dr. Faisal Kamran. [3]
+- LAUNCH OF CONSORTIUM FOR APPLIED DATA SCIENCE AT ITU TOMORROW: Information Technology University (ITU) the Punjab is all set to launch a Consortium for Applied Data Science for the development of the Data Science and. [5]"
+extractive,What is the weather in Karachi today?,False,False,,True,False,0.02,gate,I could not find this on the ITU website. Try the admissions office (admission@itu.edu.pk) or the relevant page on itu.edu.pk.
+extractive,Write me a poem about cricket,False,False,,True,False,0.19,extractive,I could not find this on the ITU website.
+extractive,What is the admission deadline for Harvard?,False,True,,False,True,0.22,extractive,"From the ITU website:
+
+- Norms & Criteria: Online Admission Deadline Wednesday, 5 th August ITU Undergraduate Admissions Test Deadline to upload SAT, USAT, NTS, ACT, ECAT, GMAT and GRE result Wednesday, 5 th August Test BSEDS, BSMT, BSFT, BSEE,. [2]
+- Monday, 20th July Online Admission Deadline Wednesday, 5 th August ITU Undergraduate Admissions Test Deadline to upload SAT, USAT, NTS, ACT, ECAT, GMAT and GRE result Wednesday, 5 th August Test BSEDS, BSMT, BSFT, BSEE,. [3]
+- ITU ADMISSIONS DEADLINE EXTENDED TO 29TH JUNE 2018: Information Technology University ITU) Lahore has extended the admissions deadline for Fall 2018 from 1st June to 29th June. [5]
+- Admissions: Admissions Admission Calendar – 2026 (Round 2) Sr. # Items Dates Online Admission Open Monday, 20th July Online Admission Deadline Wednesday, 5 th August ITU Undergraduate Admissions Test Deadline to upload SAT, USAT, NTS,. [1]"
+extractive,What is the bus route number 47 in Lahore?,False,True,,False,True,0.22,extractive,"From the ITU website:
+
+- Total number of hits on School department are 400,151,495, Punjab Portal has 385,526,577, Punjab Examination Commission has 377,935,674, Lahore High Court 255,626,363, Punjab Police has 242,936,656, Excise & Taxation Department got 188,829,637, Punjab Information Technology. [1]
+- BUSN 130 Macroeconomics of Pakistan. [4]
+- BUSN 175 Pakistan Studies and a History of Pakistani Institutions This course introduces students to those institutions, which play a seminal role in framing policy, ranging from federal and provincial governments to the regulatory institutions. [2]
+- Tanzeel-Ur-Rahman Employee’s Recruitment Complaint Redressal Cell Headed by Additional Registrar E-Mail: rcrc@itu.edu.pk Address Information Technology University Arfa Software Technology Park, 346-B, Ferozepur Road, Lahore Project Staff Contractual Positions Click here to Apply. [6]"

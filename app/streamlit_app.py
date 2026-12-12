@@ -10,7 +10,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import analytics  # noqa: E402
 import query_log  # noqa: E402
-from config import ROOT  # noqa: E402
+from config import GENERATOR, LOCAL_MODEL, ROOT  # noqa: E402
 from rag import answer, get_retriever  # noqa: E402
 
 # Fixed categorical order (validated colour-blind-safe palette); never cycled.
@@ -53,12 +53,13 @@ def chat_page():
                 box.markdown("".join(buf) + "▌")
             # last 3 exchanges as plain-text history for follow-up questions
             hist = [{"role": m["role"], "content": m["content"]} for m in st.session_state.messages[-7:-1]]
-            try:
-                ans = answer(q, history=hist, on_text=on_text)
-            except Exception as e:  # noqa: BLE001
-                box.error(f"Could not reach Claude: {e}. Is ANTHROPIC_API_KEY set?")
-                return
+            gen = st.session_state.get("generator", GENERATOR)
+            spinner = "Thinking on the CPU (first answer also loads the model)..." if gen == "local" else "Searching..."
+            with st.spinner(spinner):
+                ans = answer(q, history=hist, on_text=on_text, generator=gen)
             box.markdown(ans.text)
+            if ans.usage.get("fallback_reason"):
+                st.caption(f"⚠️ Local model unavailable ({ans.usage['fallback_reason'][:120]}), used the extractive answer.")
             srcs = [{"n": n, "title": h.title, "url": h.url, "score": round(h.score, 3)} for n, h in enumerate(ans.sources, 1)]
             render_sources(srcs)
             qid = query_log.log(ans)
@@ -159,7 +160,7 @@ def eval_page():
     st.title("🧪 Evaluation")
     p = ROOT / "eval" / "summary.json"
     if not p.exists():
-        st.info("Run `python src/evaluate.py` (add `--answers` to also score Claude's answers).")
+        st.info("Run `python src/evaluate.py` (add `--answers` to also score the generated answers, offline).")
         return
     s = json.loads(p.read_text())
     st.write(f"Test set: **{s['n_questions']} questions** ({s.get('n_in_scope', '?')} answerable from the site, the rest out of scope), k = {s['k']}")
@@ -173,10 +174,17 @@ def eval_page():
     st.plotly_chart(fig, width="stretch")
     st.dataframe(ret, hide_index=True)
     if "answers" in s:
-        st.subheader("Answer quality")
-        cols = st.columns(len(s["answers"]))
-        for col, (k, v) in zip(cols, s["answers"].items()):
-            col.metric(k.replace("_", " "), v if v is None or k.endswith("_s") else f"{v:.0%}")
+        st.subheader("Answer quality (offline generators, no API key)")
+        ans = pd.DataFrame(s["answers"]).T
+        lat = ans.pop("mean_latency_s")
+        long = ans.reset_index().rename(columns={"index": "generator"}).melt(id_vars="generator", var_name="metric",
+                                                                             value_name="score")
+        fig = px.bar(long, x="metric", y="score", color="generator", barmode="group", text_auto=".0%",
+                     title="Local LLM vs. extractive baseline", color_discrete_sequence=SERIES)
+        fig.update_layout(**LAYOUT, xaxis_title=None, yaxis_title=None, yaxis_range=[0, 1.1], yaxis_tickformat=".0%",
+                          legend_title=None, bargap=0.25, bargroupgap=0.1)
+        st.plotly_chart(fig, width="stretch")
+        st.caption("Mean latency per question (CPU): " + ", ".join(f"{g} {v:.1f} s" for g, v in lat.items()))
     rp = ROOT / "eval" / "results_retrieval.csv"
     if rp.exists():
         with st.expander("Per-question retrieval results"):
@@ -188,6 +196,10 @@ def eval_page():
 
 
 page = st.sidebar.radio("Go to", ["💬 Chat", "📊 Analytics", "🧪 Evaluation"])
+labels = {"local": f"Local LLM ({LOCAL_MODEL.split('/')[-1]})", "extractive": "Extractive (instant, no LLM)"}
+st.sidebar.radio("Answer engine", list(labels), format_func=labels.get, key="generator",
+                 index=list(labels).index(GENERATOR) if GENERATOR in labels else 0,
+                 help="Both run offline on your computer. No API key or paid service is used.")
 st.sidebar.markdown("---\nData: public pages of [itu.edu.pk](https://itu.edu.pk), crawled politely. "
                     "Not an official ITU service.")
 {"💬 Chat": chat_page, "📊 Analytics": analytics_page, "🧪 Evaluation": eval_page}[page]()

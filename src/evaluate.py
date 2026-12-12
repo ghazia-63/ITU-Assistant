@@ -7,12 +7,14 @@ Retrieval metrics (no API key needed):
   Compared for three retrievers: TF-IDF keyword baseline, sentence-transformer embeddings (FAISS),
   and hybrid reciprocal-rank fusion of both (the one the chatbot uses).
 
-Answer metrics (needs ANTHROPIC_API_KEY, add --answers):
+Answer metrics (add --answers; runs fully offline, no API key):
   - Keyword accuracy : the answer contains the expected key facts
   - Cited            : the answer contains at least one [n] citation
   - Abstention       : out-of-scope questions are correctly declined
 
-Usage: python src/evaluate.py [--answers] [--k 5]
+  Each answer generator is scored separately: the local LLM and the extractive (no-LLM) baseline.
+
+Usage: python src/evaluate.py [--answers] [--generators local extractive] [--k 5]
 Writes eval/results_retrieval.csv, eval/results_answers.csv, eval/summary.json
 """
 from __future__ import annotations
@@ -50,7 +52,8 @@ def retrieval_metrics(name, search, tests, k):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--k", type=int, default=5)
-    ap.add_argument("--answers", action="store_true", help="also generate answers with Claude (uses API credits)")
+    ap.add_argument("--answers", action="store_true", help="also generate and score answers (offline, no API key)")
+    ap.add_argument("--generators", nargs="+", default=["local", "extractive"], choices=["local", "extractive"])
     args = ap.parse_args()
 
     tests = json.loads((EVAL / "test_questions.json").read_text(encoding="utf-8"))
@@ -67,24 +70,29 @@ def main():
     if args.answers:
         from rag import answer
         arows = []
-        for t in tests:
-            a = answer(t["question"])
-            text = a.text.lower()
-            kw = t.get("answer_keywords", [])
-            kw_hit = sum(k.lower() in text for k in kw) / len(kw) if kw else None
-            arows.append({"question": t["question"], "in_scope": bool(t["relevant_urls"]),
-                          "answered": a.answered, "keyword_recall": kw_hit,
-                          "correct": (kw_hit is not None and kw_hit >= 0.5) if t["relevant_urls"] else (not a.answered),
-                          "cited": bool(re.search(r"\[\d+\]", a.text)), "latency_s": round(a.latency_s, 2),
-                          "answer": a.text})
+        for gen in args.generators:
+            for n, t in enumerate(tests, 1):
+                a = answer(t["question"], generator=gen)
+                print(f"[{gen} {n}/{len(tests)}] {a.latency_s:.1f}s  {t['question']}", flush=True)
+                text = a.text.lower()
+                kw = t.get("answer_keywords", [])
+                kw_hit = sum(k.lower() in text for k in kw) / len(kw) if kw else None
+                arows.append({"generator": gen, "question": t["question"], "in_scope": bool(t["relevant_urls"]),
+                              "answered": a.answered, "keyword_recall": kw_hit,
+                              "correct": (kw_hit is not None and kw_hit >= 0.5) if t["relevant_urls"] else (not a.answered),
+                              "cited": bool(re.search(r"\[\d+\]", a.text)), "latency_s": round(a.latency_s, 2),
+                              "used": a.usage.get("generator", gen), "answer": a.text})
         adf = pd.DataFrame(arows)
         adf.to_csv(EVAL / "results_answers.csv", index=False)
-        ins = adf[adf.in_scope]
-        summary["answers"] = {"answer_accuracy_in_scope": round(ins.correct.mean(), 3),
-                              "citation_rate_in_scope": round(ins.cited.mean(), 3),
-                              "abstention_accuracy_out_of_scope": round(adf[~adf.in_scope].correct.mean(), 3)
-                              if (~adf.in_scope).any() else None,
-                              "mean_latency_s": round(adf.latency_s.mean(), 2)}
+        summary["answers"] = {}
+        for gen, g in adf.groupby("generator", sort=False):
+            ins, oos = g[g.in_scope], g[~g.in_scope]
+            summary["answers"][gen] = {
+                "answer_accuracy_in_scope": round(float(ins.correct.mean()), 3),
+                "mean_keyword_recall_in_scope": round(float(ins.keyword_recall.mean()), 3),
+                "citation_rate_in_scope": round(float(ins.cited.mean()), 3),
+                "abstention_accuracy_out_of_scope": round(float(oos.correct.mean()), 3) if len(oos) else None,
+                "mean_latency_s": round(float(g.latency_s.mean()), 2)}
 
     (EVAL / "summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))

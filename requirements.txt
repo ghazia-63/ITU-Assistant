@@ -1,4 +1,6 @@
-anthropic>=2.18
+torch>=2.3
+transformers>=4.45
+accelerate>=0.30
 sentence-transformers>=3.0
 faiss-cpu>=1.8
 streamlit>=1.40

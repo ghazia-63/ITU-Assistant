@@ -1,4 +1,4 @@
-"""Generate DEMO traffic for the analytics dashboard (retrieval only, no Claude calls).
+"""Generate DEMO traffic for the analytics dashboard (retrieval only, no answer generation).
 
 Every row is stored with origin='simulated' so it is never mixed up with real user data.
 'answered' is approximated as best-match similarity >= MIN_SCORE. Timestamps are spread over

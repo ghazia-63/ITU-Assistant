@@ -18,5 +18,21 @@
       "precision_at_k": 0.328,
       "mrr": 0.693
     }
+  },
+  "answers": {
+    "local": {
+      "answer_accuracy_in_scope": 0.72,
+      "mean_keyword_recall_in_scope": 0.707,
+      "citation_rate_in_scope": 1.0,
+      "abstention_accuracy_out_of_scope": 1.0,
+      "mean_latency_s": 28.8
+    },
+    "extractive": {
+      "answer_accuracy_in_scope": 0.8,
+      "mean_keyword_recall_in_scope": 0.767,
+      "citation_rate_in_scope": 1.0,
+      "abstention_accuracy_out_of_scope": 0.5,
+      "mean_latency_s": 0.23
+    }
   }
 }
